@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | Fertilizer Shop</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-seedling"></i>
+            FertilizerShop
+        </div>
+
+        <div class="search-box">
+
+            <input type="text" id="searchInput" placeholder="Search Products...">
+
+            <button>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="products.html">Products</a></li>
+
+            <li><a href="#">About</a></li>
+
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+
+        <div class="nav-icons">
+
+            <a href="#">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+
+            <button class="login-btn">
+                Login
+            </button>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ================= PAGE HEADER ================= -->
+
+    <section class="page-header">
+
+        <h1>Our Products</h1>
+
+        <p>
+            Browse premium fertilizers for every farming need.
+        </p>
+
+    </section>
+
+
+
+    <!-- ================= FILTERS ================= -->
+
+    <section class="filters">
+
+        <div class="filter-box">
+
+            <select id="categoryFilter">
+
+                <option value="">All Categories</option>
+
+            </select>
+
+        </div>
+
+        <div class="filter-box">
+
+            <select id="stockFilter">
+
+                <option value="">All Stock</option>
+
+                <option value="in">In Stock</option>
+
+                <option value="out">Out of Stock</option>
+
+            </select>
+
+        </div>
+
+        <div class="filter-box">
+
+            <select id="sortProducts">
+
+                <option value="">Sort By</option>
+
+                <option value="low">Price : Low to High</option>
+
+                <option value="high">Price : High to Low</option>
+
+            </select>
+
+        </div>
+
+        <div class="filter-box">
+
+            <select id="priceFilter">
+
+                <option value="">All Prices</option>
+
+                <option value="below500">Below Rs. 500</option>
+
+                <option value="500to700">Rs. 500 - Rs. 700</option>
+
+                <option value="above700">Above Rs. 700</option>
+
+            </select>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="products">
+
+        <div class="product-container" id="product-container">
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-section">
+
+                <h2>
+                    <i class="fa-solid fa-seedling"></i>
+                    FertilizerShop
+                </h2>
+
+                <p>
+                    Premium fertilizers for healthy crops and better harvests.
+                </p>
+
+            </div>
+
+            <div class="footer-section">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="products.html">Products</a></li>
+
+                    <li><a href="#">About</a></li>
+
+                    <li><a href="#">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-section">
+
+                <h3>Contact</h3>
+
+                <p>Bangalore, Karnataka</p>
+
+                <p>+91 9876543210</p>
+
+                <p>support@fertilizershop.com</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 FertilizerShop. All Rights Reserved.</p>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/api.js"></script>
+
+    <script src="js/products.js"></script>
+
+    <script src="js/productsPage.js"></script>
+
+</body>
+
+</html>

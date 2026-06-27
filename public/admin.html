@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | FertilizerShop</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+</head>
+
+<body class="admin-body">
+    <aside class="admin-sidebar">
+        <div class="admin-brand" onclick="location.href='index.html'">
+            <i class="fa-solid fa-seedling"></i>
+            FertilizerShop
+        </div>
+
+        <nav class="admin-menu">
+            <a href="#dashboard" class="active"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+            <a href="#categories"><i class="fa-solid fa-layer-group"></i> Categories</a>
+            <a href="#products"><i class="fa-solid fa-boxes-stacked"></i> Products</a>
+            <a href="#orders"><i class="fa-solid fa-truck-fast"></i> Orders</a>
+            <a href="index.html"><i class="fa-solid fa-store"></i> Storefront</a>
+        </nav>
+    </aside>
+
+    <main class="admin-main">
+        <header class="admin-topbar">
+            <div>
+                <p>Signed in as</p>
+                <h1 data-auth-name>Admin</h1>
+            </div>
+            <button class="ghost-btn" onclick="logout()">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                Logout
+            </button>
+        </header>
+
+        <section id="dashboard" class="admin-section">
+            <div class="section-heading compact">
+                <span>Overview</span>
+                <h2>Dashboard</h2>
+            </div>
+
+            <div class="stats-grid">
+                <article class="stat-card">
+                    <i class="fa-solid fa-box"></i>
+                    <p>Total Products</p>
+                    <strong id="totalProducts">0</strong>
+                </article>
+                <article class="stat-card">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <p>Total Categories</p>
+                    <strong id="totalCategories">0</strong>
+                </article>
+                <article class="stat-card">
+                    <i class="fa-solid fa-receipt"></i>
+                    <p>Total Orders</p>
+                    <strong id="totalOrders">0</strong>
+                </article>
+                <article class="stat-card">
+                    <i class="fa-solid fa-users"></i>
+                    <p>Total Users</p>
+                    <strong id="totalUsers">0</strong>
+                </article>
+            </div>
+        </section>
+
+        <section id="categories" class="admin-section">
+            <div class="section-heading compact">
+                <span>Catalog</span>
+                <h2>Categories</h2>
+            </div>
+            <div id="adminCategories"></div>
+        </section>
+
+        <section id="products" class="admin-section">
+            <div class="section-heading compact">
+                <span>Inventory</span>
+                <h2>Products</h2>
+            </div>
+            <div id="adminProducts"></div>
+        </section>
+
+        <section id="orders" class="admin-section">
+            <div class="section-heading compact">
+                <span>Fulfillment</span>
+                <h2>Orders</h2>
+            </div>
+            <div id="adminOrders"></div>
+        </section>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/admin.js"></script>
+</body>
+
+</html>

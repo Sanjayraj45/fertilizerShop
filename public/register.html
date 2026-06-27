@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | FertilizerShop</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo" onclick="location.href='index.html'">
+            <i class="fa-solid fa-seedling"></i>
+            FertilizerShop
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="auth-page">
+        <section class="form-card">
+            <div class="section-heading compact">
+                <span>Start shopping</span>
+                <h1>Create Account</h1>
+            </div>
+
+            <form id="registerForm" class="stacked-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" autocomplete="new-password" minlength="6" required>
+                </div>
+
+                <div class="message" id="registerMessage" hidden></div>
+
+                <button type="submit" class="primary-btn">
+                    <i class="fa-solid fa-user-plus"></i>
+                    Register
+                </button>
+            </form>
+
+            <p class="form-switch">
+                Already registered? <a href="login.html">Login</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/register.js"></script>
+</body>
+
+</html>

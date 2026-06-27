@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | FertilizerShop</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo" onclick="location.href='index.html'">
+            <i class="fa-solid fa-seedling"></i>
+            FertilizerShop
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="orders.html">Orders</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <button class="login-btn">Profile</button>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <div class="section-heading">
+            <span>Shopping</span>
+            <h1>Cart</h1>
+        </div>
+
+        <section class="cart-layout">
+            <div class="data-card table-card">
+                <table class="admin-table cart-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Total</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="cartItems"></tbody>
+                </table>
+            </div>
+
+            <aside class="data-card cart-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-line">
+                    <span>Items</span>
+                    <strong id="summaryQuantity">0</strong>
+                </div>
+                <div class="summary-line total">
+                    <span>Total</span>
+                    <strong id="summaryTotal">Rs. 0.00</strong>
+                </div>
+                <a href="checkout.html" class="primary-btn" id="checkoutLink">
+                    <i class="fa-solid fa-credit-card"></i>
+                    Checkout
+                </a>
+                <button class="ghost-btn" id="emptyCartBtn">
+                    <i class="fa-solid fa-trash"></i>
+                    Empty Cart
+                </button>
+            </aside>
+        </section>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/cart.js"></script>
+</body>
+
+</html>

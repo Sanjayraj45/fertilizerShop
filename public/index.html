@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fertilizer Shop</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo" onclick="location.href='index.html'">
+        <i class="fa-solid fa-seedling"></i>
+        FertilizerShop
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="products.html">Products</a></li>
+
+        <li><a href="#features">About</a></li>
+
+        <li><a href="#footer">Contact</a></li>
+
+    </ul>
+
+    <div class="nav-icons">
+
+        <a href="#" title="Wishlist">
+            <i class="fa-regular fa-heart"></i>
+        </a>
+
+        <a href="#" title="Cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+
+        <button class="login-btn"
+            onclick="location.href='login.html'">
+            Login
+        </button>
+
+    </div>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Grow Better. Harvest More.</h1>
+
+        <p>
+            Premium fertilizers designed to improve soil fertility,
+            maximize crop yield, and support sustainable farming
+            for every farmer.
+        </p>
+
+        <button onclick="location.href='products.html'">
+
+            Shop Now
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="categories">
+
+    <h2>Shop by Category</h2>
+
+    <div class="category-container">
+
+        <div class="category-card"
+            onclick="openCategory('Organic')">
+
+            <img src="images/placeholder.jpg">
+
+            <h3>Organic Fertilizer</h3>
+
+        </div>
+
+        <div class="category-card"
+            onclick="openCategory('NPK')">
+
+            <img src="images/placeholder.jpg">
+
+            <h3>NPK Fertilizer</h3>
+
+        </div>
+
+        <div class="category-card"
+            onclick="openCategory('Urea')">
+
+            <img src="images/placeholder.jpg">
+
+            <h3>Urea</h3>
+
+        </div>
+
+        <div class="category-card"
+            onclick="openCategory('Compost')">
+
+            <img src="images/placeholder.jpg">
+
+            <h3>Compost</h3>
+
+        </div>
+
+        <div class="category-card"
+            onclick="openCategory('Potash')">
+
+            <img src="images/placeholder.jpg">
+
+            <h3>Potash</h3>
+
+        </div>
+
+        <div class="category-card"
+            onclick="openCategory('Micronutrients')">
+
+            <img src="images/placeholder.jpg">
+
+            <h3>Micronutrients</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="features" id="features">
+
+    <h2>Why Choose FertilizerShop?</h2>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <div class="feature-icon">🚚</div>
+            <h3>Fast Delivery</h3>
+            <p>
+                Quick and reliable delivery across India with safe packaging.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🌱</div>
+            <h3>Premium Quality</h3>
+            <p>
+                High-quality fertilizers tested to improve crop health and yield.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">💳</div>
+            <h3>Secure Payment</h3>
+            <p>
+                100% secure online payment with multiple payment options.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">📞</div>
+            <h3>24/7 Support</h3>
+            <p>
+                Friendly customer support whenever you need assistance.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CUSTOMER REVIEWS ================= -->
+
+<section class="reviews">
+
+    <h2>What Our Customers Say</h2>
+
+    <div class="review-container">
+
+        <div class="review-card">
+
+            <img src="images/placeholder.jpg" alt="Customer">
+
+            <h3>Ramesh Kumar</h3>
+
+            <p class="stars">⭐⭐⭐⭐⭐</p>
+
+            <p>
+                Excellent fertilizer quality. My crop yield increased significantly.
+                Highly recommended.
+            </p>
+
+        </div>
+
+        <div class="review-card">
+
+            <img src="images/placeholder.jpg" alt="Customer">
+
+            <h3>Suresh Patel</h3>
+
+            <p class="stars">⭐⭐⭐⭐⭐</p>
+
+            <p>
+                Fast delivery, genuine products and excellent customer support.
+            </p>
+
+        </div>
+
+        <div class="review-card">
+
+            <img src="images/placeholder.jpg" alt="Customer">
+
+            <h3>Anita Sharma</h3>
+
+            <p class="stars">⭐⭐⭐⭐☆</p>
+
+            <p>
+                Very satisfied with the product quality.
+                Will definitely purchase again.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer" id="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-section">
+
+            <h2>
+                <i class="fa-solid fa-seedling"></i>
+                FertilizerShop
+            </h2>
+
+            <p>
+                Providing premium fertilizers to help farmers improve crop yield
+                and build a sustainable future.
+            </p>
+
+        </div>
+
+        <div class="footer-section">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="products.html">Products</a></li>
+
+                <li><a href="#features">About</a></li>
+
+                <li><a href="#footer">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="footer-section">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Bangalore, Karnataka
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +91 98765 43210
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                support@fertilizershop.com
+            </p>
+
+        </div>
+
+        <div class="footer-section">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 FertilizerShop. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/products.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

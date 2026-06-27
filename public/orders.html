@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders | FertilizerShop</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo" onclick="location.href='index.html'">
+            <i class="fa-solid fa-seedling"></i>
+            FertilizerShop
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="cart.html" title="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
+            <button class="login-btn">Profile</button>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <div class="section-heading">
+            <span>Account</span>
+            <h1>My Orders</h1>
+        </div>
+
+        <div id="ordersContainer">
+            <p class="empty-state">Loading orders...</p>
+        </div>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/orders.js"></script>
+</body>
+
+</html>
